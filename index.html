@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cybersecurity Projects | Cynglchf</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #101216;
+      color: #E2E5E9;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #101216;
+      border-bottom: 1px solid #303640;
+    }
+
+    .logo {
+      color: #E2E5E9;
+      font-weight: bold;
+      font-size: 19px;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #A5ABB5;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #FFFFFF;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 75px 8%;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 55px);
+      margin-bottom: 20px;
+      line-height: 1.2;
+      color: #E2E5E9;
+      font-weight: 700;
+    }
+
+    .intro {
+      color: #A5ABB5;
+      max-width: 650px;
+      font-size: 16px;
+      margin-bottom: 85px;
+    }
+
+    h2 {
+      font-size: 26px;
+      color: #E2E5E9;
+      margin-bottom: 28px;
+    }
+
+    .project-list {
+      display: grid;
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #191D24;
+      border: 1px solid #303640;
+      border-radius: 10px;
+      padding: 32px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .project-card:hover {
+      border-color: #687486;
+      transform: translateY(-3px);
+    }
+
+    .project-number {
+      color: #8F9AAA;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .project-card h3 {
+      color: #E2E5E9;
+      font-size: 21px;
+      margin-bottom: 14px;
+    }
+
+    .project-card p {
+      color: #A5ABB5;
+      max-width: 750px;
+      margin-bottom: 22px;
+      font-size: 15px;
+    }
+
+    .project-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 22px;
+    }
+
+    .project-meta span {
+      background: #242A33;
+      color: #C2CAD4;
+      border: 1px solid #3A424E;
+      border-radius: 5px;
+      padding: 5px 11px;
+      font-size: 11px;
+      letter-spacing: 0.5px;
+    }
+
+    .project-link {
+      color: #C2CAD4;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      transition: color 0.2s ease;
+    }
+
+    .project-link:hover {
+      color: #FFFFFF;
+    }
+
+    footer {
+      padding: 28px 8%;
+      border-top: 1px solid #303640;
+      color: #7F8793;
+      font-size: 12px;
+      text-align: center;
+      background: #101216;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      main {
+        padding: 50px 7%;
+      }
+
+      .project-card {
+        padding: 23px;
+      }
+
+      .intro {
+        margin-bottom: 60px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <section>
+      <h1>Cybersecurity Projects</h1>
+
+      <p class="intro">
+        A collection of technical projects focused on cybersecurity and security testing. Each project
+        documents its objectives, implementation and findings.
+      </p>
+    </section>
+
+    <section id="projects">
+
+      <h2>Projects</h2>
+
+      <div class="project-list">
+
+        <article class="project-card">
+
+          <div class="project-number">PROJECT 01</div>
+
+          <h3>USB HID Attack &amp; Automated Reconnaissance</h3>
+
+          <p>
+            A practical security project examining USB Human Interface
+            Device (HID) attack techniques and automated reconnaissance.
+          </p>
+
+          <div class="project-meta">
+            <span>CYBERSECURITY</span>
+            <span>USB HID</span>
+            <span>RASPBERRY PI PICO</span>
+            <span>CIRCUITPYTHON</span>
+          </div>
+
+          <a class="project-link" href="projects/usb-hid-attack.html">
+            View project details →
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Cynglchf
+  </footer>
+
+</body>
+</html>
