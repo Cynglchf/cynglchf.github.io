@@ -74,6 +74,28 @@
       max-width: 780px;
     }
 
+    .code-block {
+      background: #18191B;
+      border: 1px solid #35373B;
+      border-radius: 6px;
+      padding: 16px 18px;
+      font-family: "SFMono-Regular", Consolas, Menlo, monospace;
+      font-size: 13px;
+      color: #B9D9B4;
+      overflow-x: auto;
+      margin-top: 10px;
+      margin-bottom: 20px;
+      max-width: 780px;
+      white-space: pre;
+    }
+
+    .code-label {
+      font-size: 12px;
+      color: #8A8D93;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
     video, img {
       display: block;
       width: 100%;
@@ -179,6 +201,38 @@
         The demonstration illustrates how physical USB devices
         can generate keyboard input without requiring manual
         interaction with the computer.
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>Code Highlights</h2>
+      <p>
+        A short look at how the device identifies itself to the host
+        and the overall flow it follows once connected. The full
+        reconnaissance command sequence is intentionally omitted here
+        to avoid publishing a ready-to-run attack script.
+      </p>
+
+      <div class="code-label">HID keyboard setup (CircuitPython, code.py)</div>
+      <div class="code-block" style="color: #9A9DA3;">import usb_hid
+from adafruit_hid.keyboard import Keyboard
+from adafruit_hid.keycode import Keycode
+
+# Device enumerates to the host as a standard USB HID keyboard
+kbd = Keyboard(usb_hid.devices)</div>
+
+      <div class="code-label">Execution flow (simplified)</div>
+      <div class="code-block" style="color: #9A9DA3;">on USB connect:
+    wait for OS to enumerate device as keyboard
+    open Run dialog -> launch PowerShell.exe
+    send predefined keystroke sequence
+        -> runs local recon commands
+        -> writes the output to .txt file
+    done</div>
+
+      <p>
+        The automation code is not published here, since
+        releasing a ready-to-run keystroke injection script could potentially be misused. 
       </p>
     </section>
 
