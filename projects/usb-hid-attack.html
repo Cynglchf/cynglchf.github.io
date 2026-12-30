@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6,84 +7,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>USB HID Attack &amp; Automated Reconnaissance | Cynglchf</title>
-</head>
-<body>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
 
-    body {
-      background: #101216;
-      color: #E2E5E9;
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-    }
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { background: #1B1C1E; color: #F1F2F3; font-family: Arial, sans-serif; line-height: 1.7; }
 
     header {
       padding: 22px 8%;
-      border-bottom: 1px solid #303640;
-    }
-
-    .logo {
-      color: #E2E5E9;
-      font-weight: bold;
-      font-size: 19px;
-      letter-spacing: 2px;
-      text-decoration: none;
-    }
-
-    main {
-      max-width: 1000px;
-      margin: auto;
-      padding: 65px 8%;
-    }
-
-    .back-link {
-      display: inline-block;
-      color: #A5ABB5;
-      text-decoration: none;
-      font-size: 14px;
-      margin-bottom: 35px;
-    }
-
-    .back-link:hover {
-      color: #FFFFFF;
-    }
-
-    .project-number {
-      color: #8F9AAA;
-      font-size: 12px;
-      letter-spacing: 3px;
-      margin-bottom: 15px;
-    }
-
-    h1 {
-      font-size: clamp(32px, 5vw, 46px);
-      line-height: 1.2;
-      margin-bottom: 22px;
-    }
-
-    .intro {
-      color: #A5ABB5;
-      font-size: 16px;
-      max-width: 750px;
-      margin-bottom: 35px;
-    }
-
-    .project-meta {
       display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-bottom: 55px;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #35373B;
     }
+
+    .logo { color: #F1F2F3; font-weight: bold; font-size: 19px; letter-spacing: 2px; text-decoration: none; }
+
+    nav { display: flex; gap: 24px; }
+    nav a, .back-link { color: #9A9DA3; text-decoration: none; font-size: 14px; }
+    nav a:hover, .back-link:hover { color: #FFFFFF; }
+
+    main { max-width: 1100px; margin: auto; padding: 75px 8%; }
+
+    .back-link { display: inline-block; margin-bottom: 35px; }
+
+    .project-number { color: #9A9DA3; font-size: 12px; letter-spacing: 2px; margin-bottom: 12px; }
+
+    h1 { font-size: clamp(32px, 6vw, 55px); line-height: 1.2; margin-bottom: 20px; }
+
+    .intro { color: #9A9DA3; font-size: 16px; max-width: 750px; margin-bottom: 30px; }
+
+    .project-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 55px; }
 
     .project-meta span {
-      background: #242A33;
-      color: #C2CAD4;
-      border: 1px solid #3A424E;
+      background: #2D2F33;
+      color: #D5D7DA;
+      border: 1px solid #43464B;
       border-radius: 5px;
       padding: 5px 11px;
       font-size: 11px;
@@ -91,60 +50,51 @@
     }
 
     .content-section {
-      padding: 32px 0;
-      border-top: 1px solid #303640;
+      background: #232427;
+      border: 1px solid #35373B;
+      border-radius: 10px;
+      padding: 32px;
+      margin-bottom: 20px;
     }
 
-    h2 {
-      font-size: 22px;
-      margin-bottom: 16px;
-      color: #E2E5E9;
-    }
+    h2 { font-size: 22px; margin-bottom: 16px; }
 
-    .content-section p {
-      color: #A5ABB5;
-      font-size: 15px;
-      max-width: 780px;
-    }
+    .content-section p, .content-section ul { color: #9A9DA3; font-size: 15px; max-width: 780px; }
+    .content-section p + p { margin-top: 15px; }
+    .content-section ul { padding-left: 22px; }
+    .content-section li { margin-bottom: 8px; }
+    .content-section a { color: #D5D7DA; }
 
-    .content-section ul {
-      padding-left: 22px;
-      color: #A5ABB5;
-      font-size: 15px;
+    video, img {
+      display: block;
+      width: 100%;
+      margin: 24px auto;
+      border-radius: 8px;
+      border: 1px solid #35373B;
     }
+    video { max-width: 900px; }
+    img { max-width: 700px; }
 
-    .content-section li {
-      margin-bottom: 8px;
-    }
-
-    .notice {
-      background: #191D24;
-      border: 1px solid #303640;
-      border-left: 3px solid #8F9AAA;
-      border-radius: 5px;
-      padding: 20px;
-      margin-top: 20px;
-      color: #A5ABB5;
-      font-size: 14px;
-    }
-
-    footer {
-      padding: 28px 8%;
-      border-top: 1px solid #303640;
-      color: #7F8793;
-      font-size: 12px;
-      text-align: center;
-    }
+    footer { padding: 28px 8%; border-top: 1px solid #35373B; color: #8A8D93; font-size: 12px; text-align: center; }
 
     @media (max-width: 600px) {
-      main {
-        padding: 45px 7%;
-      }
+      header { flex-direction: column; gap: 18px; }
+      main { padding: 50px 7%; }
+      .content-section { padding: 23px; }
     }
   </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../index.html">Cynglchf</a>
+    <nav>
+      <a href="../index.html#projects">Projects</a>
+      <a href="https://github.com/Cynglchf">GitHub</a>
+    </nav>
+  </header>
 
   <main>
-    <a class="back-link" href="../index.html">← Back to projects</a>
+    <a class="back-link" href="../index.html#projects">← Back to projects</a>
 
     <div class="project-number">PROJECT 01</div>
 
@@ -168,18 +118,15 @@
 
     <section class="content-section">
       <h2>Project Overview</h2>
-
       <p>
         During my master's studies, I developed an interest in
         microcontrollers and their potential applications in
         cybersecurity. This project was my first demonstration
         of a microcontroller-based attack technique.
       </p>
-
-      <p style="margin-top: 15px;">
+      <p>
         The project uses a microcontroller to emulate
         a USB keyboard and perform a Keystroke Injection Attack.
-    </a>
         It automates the discovery and collection of selected
         information about a Windows system and its security
         configuration as a demonstration.
@@ -188,7 +135,6 @@
 
     <section class="content-section">
       <h2>Hardware &amp; Software</h2>
-
       <ul>
         <li><strong>Microcontroller:</strong> Raspberry Pi Pico (RP2040)</li>
         <li><strong>Programming language:</strong> CircuitPython</li>
@@ -200,72 +146,43 @@
 
     <section class="content-section">
       <h2>Attack Technique</h2>
-
       <p>
         The project demonstrates attack technique classified by MITRE ATT&amp;CK as
-        <a href="https://attack.mitre.org/techniques/T1674/"
-           target="_blank"
-           rel="noopener noreferrer"
-           style="color: #C2CAD4;">
-           Input Injection (T1674).
-        </a>
+        <a href="https://attack.mitre.org/techniques/T1674/" target="_blank" rel="noopener noreferrer">Input Injection (T1674).</a>
       </p>
     </section>
 
     <section class="content-section">
       <h2>Technical Implementation</h2>
-
       <p>
         The Raspberry Pi Pico is configured to act as a USB HID
         keyboard. A CircuitPython program stored on the device
         starts automatically when the Raspberry Pi Pico is connected to a
         computer.
       </p>
-
-      <p style="margin-top: 15px;">
+      <p>
         The program executes a predefined sequence of keystrokes
         to open Windows PowerShell and run commands for local
         system reconnaissance. The process automates the collection
         of selected information related to the Windows system
         and its security configuration.
       </p>
-
-      <p style="margin-top: 15px;">
+      <p>
         The demonstration illustrates how physical USB devices
         can generate keyboard input without requiring manual
         interaction with the computer.
       </p>
     </section>
 
-<section class="content-section">
-  <h2>Project Showcase</h2>
-
-  <p>
-    Test
-    <video
-    controls
-    preload="metadata"
-    style="width: 100%; max-width: 900px; display: block;
-           margin: 24px auto 0; border-radius: 8px;
-           border: 1px solid #303640;"
-  >
-    <source src="../assets/videos/Reconnaissance.mp4" type="video/mp4">
-    </video>
-  </p>
-
-  <p>
-    Example output of the Keystroke Injection
-  </p>
-
-  <img
-    src="../assets/images/Reconnaissance.jpg"
-    alt="Example output of the Keystroke Injection"
-    style="width: 100%; max-width: 700px; display: block;
-           margin: 24px auto; border-radius: 8px;
-           border: 1px solid #303640;"
-  >
-
-
+    <section class="content-section">
+      <h2>Project Showcase</h2>
+      <p>Test</p>
+      <video controls preload="metadata">
+        <source src="../assets/videos/Reconnaissance.mp4" type="video/mp4">
+      </video>
+      <p>Example output of the Keystroke Injection</p>
+      <img src="../assets/images/Reconnaissance.jpg" alt="Example output of the Keystroke Injection">
+    </section>
   </main>
 
   <footer>© 2026 Cynglchf</footer>
