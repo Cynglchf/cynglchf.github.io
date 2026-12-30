@@ -37,6 +37,10 @@
       .project-card { padding: 23px; }
       .intro { margin-bottom: 60px; }
     }
+    .project-card { position: relative; }
+    .project-link::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+    .project-link:focus-visible { outline: none; }
+    .project-link:focus-visible::after { outline: 2px solid #F1F2F3; outline-offset: 2px; }
   </style>
 </head>
 <body>
@@ -62,14 +66,6 @@
       <div class="project-list">
         <article class="project-card">
           <div class="project-number">PROJECT 01</div>
-          <h3>USB HID Attack &amp; Automated Reconnaissance</h3>
-          <p>A practical security project examining USB Human Interface Device (HID) attack techniques and automated reconnaissance.</p>
-          <div class="project-meta"><span>CYBERSECURITY</span><span>USB HID</span><span>RASPBERRY PI PICO</span><span>CIRCUITPYTHON</span></div>
-          <a class="project-link" href="projects/usb-hid-attack.html">View project details →</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">PROJECT 02</div>
           <h3>Honeypot Data Analysis</h3>
           <p>This project analyses real attack data collected from a honeypot system.</p>
           <div class="project-meta"><span>CYBERSECURITY</span><span>HONEYPOT</span><span>DATA ANALYSIS</span></div>
@@ -77,11 +73,19 @@
         </article>
 
         <article class="project-card">
-          <div class="project-number">PROJECT 03</div>
+          <div class="project-number">PROJECT 02</div>
           <h3>OWASP Juice Shop Vulnerability Assessment</h3>
           <p>A vulnerability assessment of OWASP Juice Shop, a deliberately insecure web application.</p>
           <div class="project-meta"><span>CYBERSECURITY</span><span>OWASP</span><span>WEB SECURITY</span></div>
           <a class="project-link" href="projects/juice-shop-walkthrough.html">View walkthrough →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">PROJECT 03</div>
+          <h3>USB HID Attack &amp; Automated Reconnaissance</h3>
+          <p>A practical security project examining USB Human Interface Device (HID) attack techniques and automated reconnaissance.</p>
+          <div class="project-meta"><span>CYBERSECURITY</span><span>USB HID</span><span>RASPBERRY PI PICO</span><span>CIRCUITPYTHON</span></div>
+          <a class="project-link" href="projects/usb-hid-attack.html">View project details →</a>
         </article>
 
       </div>
