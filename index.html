@@ -23,8 +23,8 @@
     }
 
     body {
-      background: #101216;
-      color: #E2E5E9;
+      background: #1B1C1E;
+      color: #F1F2F3;
       font-family: Arial, sans-serif;
       line-height: 1.7;
     }
@@ -34,19 +34,25 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: #101216;
-      border-bottom: 1px solid #303640;
+      background: #1B1C1E;
+      border-bottom: 1px solid #35373B;
     }
 
     .logo {
-      color: #E2E5E9;
+      color: #F1F2F3;
       font-weight: bold;
       font-size: 19px;
       letter-spacing: 2px;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
     }
 
     nav a {
-      color: #A5ABB5;
+      color: #9A9DA3;
       text-decoration: none;
       font-size: 14px;
       transition: color 0.2s ease;
@@ -66,12 +72,12 @@
       font-size: clamp(36px, 6vw, 55px);
       margin-bottom: 20px;
       line-height: 1.2;
-      color: #E2E5E9;
+      color: #F1F2F3;
       font-weight: 700;
     }
 
     .intro {
-      color: #A5ABB5;
+      color: #9A9DA3;
       max-width: 650px;
       font-size: 16px;
       margin-bottom: 85px;
@@ -79,7 +85,7 @@
 
     h2 {
       font-size: 26px;
-      color: #E2E5E9;
+      color: #F1F2F3;
       margin-bottom: 28px;
     }
 
@@ -89,33 +95,33 @@
     }
 
     .project-card {
-      background: #191D24;
-      border: 1px solid #303640;
+      background: #232427;
+      border: 1px solid #35373B;
       border-radius: 10px;
       padding: 32px;
       transition: border-color 0.25s ease, transform 0.25s ease;
     }
 
     .project-card:hover {
-      border-color: #687486;
+      border-color: #6B6E74;
       transform: translateY(-3px);
     }
 
     .project-number {
-      color: #8F9AAA;
+      color: #9A9DA3;
       font-size: 12px;
       letter-spacing: 2px;
       margin-bottom: 12px;
     }
 
     .project-card h3 {
-      color: #E2E5E9;
+      color: #F1F2F3;
       font-size: 21px;
       margin-bottom: 14px;
     }
 
     .project-card p {
-      color: #A5ABB5;
+      color: #9A9DA3;
       max-width: 750px;
       margin-bottom: 22px;
       font-size: 15px;
@@ -129,9 +135,9 @@
     }
 
     .project-meta span {
-      background: #242A33;
-      color: #C2CAD4;
-      border: 1px solid #3A424E;
+      background: #2D2F33;
+      color: #D5D7DA;
+      border: 1px solid #43464B;
       border-radius: 5px;
       padding: 5px 11px;
       font-size: 11px;
@@ -139,7 +145,7 @@
     }
 
     .project-link {
-      color: #C2CAD4;
+      color: #D5D7DA;
       text-decoration: none;
       font-size: 14px;
       font-weight: bold;
@@ -152,11 +158,11 @@
 
     footer {
       padding: 28px 8%;
-      border-top: 1px solid #303640;
-      color: #7F8793;
+      border-top: 1px solid #35373B;
+      color: #8A8D93;
       font-size: 12px;
       text-align: center;
-      background: #101216;
+      background: #1B1C1E;
     }
 
     @media (max-width: 600px) {
@@ -181,6 +187,14 @@
 </head>
 
 <body>
+  <header>
+    <a class="logo" href="#">Cynglchf</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/Cynglchf">GitHub</a>
+    </nav>
+  </header>
+
   <main>
 
     <section>
@@ -218,6 +232,50 @@
 
           <a class="project-link" href="projects/usb-hid-attack.html">
             View project details →
+          </a>
+
+        </article>
+
+        <article class="project-card">
+
+          <div class="project-number">PROJECT 02</div>
+
+          <h3>Honeypot Data Analysis</h3>
+
+          <p>
+            An analysis of data collected by a honeypot.
+          </p>
+
+          <div class="project-meta">
+            <span>CYBERSECURITY</span>
+            <span>HONEYPOT</span>
+            <span>DATA ANALYSIS</span>
+          </div>
+
+          <a class="project-link" href="https://github.com/Cynglchf/Honeypot-Data-Analysis">
+            View on GitHub →
+          </a>
+
+        </article>
+
+        <article class="project-card">
+
+          <div class="project-number">PROJECT 03</div>
+
+          <h3>OWASP Juice Shop Vulnerability Assessment</h3>
+
+          <p>
+            A vulnerability assessment of OWASP Juice Shop, a deliberately insecure web application.
+          </p>
+
+          <div class="project-meta">
+            <span>CYBERSECURITY</span>
+            <span>OWASP</span>
+            <span>WEB SECURITY</span>
+          </div>
+
+          <a class="project-link" href="https://github.com/Cynglchf/OWASP-Juice-Shop-Vulnerability-Assessment">
+            View on GitHub →
           </a>
 
         </article>
